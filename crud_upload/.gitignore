@@ -1,0 +1,7 @@
+# File sistem operasi
+.DS_Store
+Thumbs.db
+
+# File hasil upload user (folder images/ tetap dipertahankan lewat .gitkeep)
+images/*
+!images/.gitkeep
